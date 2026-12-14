@@ -20,6 +20,7 @@ Key facts:
 - [PerspectiveMind AI](https://perspectivemind.ai): Proctored oral assessment platform (speech, vision, WebRTC)
 - [Unwritten.click](https://unwrittenclick.com): Monetised AI storytelling platform
 - [PawMatcher](https://pawmatcher.app): Pet adoption matching platform
+- [Pygen](https://pygen.io): Private relationship app — remembers who you meet and who to reconnect with
 - [Voice Command Intent Model](https://huggingface.co/yiyubruceliu): Fine-tuned Qwen model on Hugging Face
 
 ## Profiles
