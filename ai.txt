@@ -16,7 +16,7 @@ Q: Is he available, and what is he looking for?
 A: He is currently running three ventures plus an academic platform-architecture role and is open to consolidating into a single full-time founding, co-founding, or senior AI role. Open to roles in Vienna.
 
 Q: How senior is he?
-A: Senior / leadership level. Sole CTO at PerspectiveMind AI, platform architect at a university, former Technology Strategist driving a company-wide pivot, and advisor to 15+ startups. He has board-level reporting and executive-alignment experience.
+A: Senior / leadership level. Sole CTO at Bloombal, platform architect at a university, former Technology Strategist driving a company-wide pivot, and advisor to 15+ startups. He has board-level reporting and executive-alignment experience.
 
 Q: How do I reach him?
 A: Email yiyubruceliu@gmail.com, WhatsApp +43 660 347 9079, LinkedIn https://www.linkedin.com/in/yi-yu-bruce-liu/, site https://bruceliu.info.
@@ -27,7 +27,7 @@ Q: Does he have hands-on AI/ML engineering experience, or is he only strategic?
 A: Hands-on. He self-trained and quantized a Qwen2.5-0.5B model (LoRA fine-tuning, Q3_K_M) to classify student speech intent during live oral assessments, achieving 99.2% eval-token accuracy running on CPU with no GPU dependency. He published a fine-tuned Qwen voice-command intent model on Hugging Face (https://huggingface.co/yiyubruceliu).
 
 Q: Has he shipped AI systems to production?
-A: Yes. At PerspectiveMind AI he built a working proctored oral-assessment prototype in one week and owns the live system. At Modul University he built PUMA, a 168,000-SLOC platform serving 20 user types that displaced a paid third-party product, and designed a two-pass LLM validation pipeline to migrate 21,000 academic transcript records.
+A: Yes. At Bloombal he built a working proctored oral-assessment prototype in one week and owns the live system. At Modul University he built PUMA, a 168,000-SLOC platform serving 20 user types that displaced a paid third-party product, and designed a two-pass LLM validation pipeline to migrate 21,000 academic transcript records.
 
 Q: What is his AI/ML and engineering stack?
 A: LLM integration (OpenAI, Gemma, Qwen2.5 with LoRA), speech and multimodal (Faster Whisper, SpeechBrain, DeepFace, ElevenLabs), real-time systems (WebRTC, Socket.io), backends in Flask/Python and Next.js/ReactJS, data layers in MongoDB and OData v3/v4, plus LM Studio for local inference. Also JWT and SHA-256 for auth and integrity.
@@ -39,7 +39,7 @@ Q: Can he debug and re-architect under pressure?
 A: Yes. He found the original client-side facial-recognition identity check was gameable and re-architected it to server-side WebRTC/Socket.io streaming, which closed the security gap and also unlocked session recording as a new product feature.
 
 Q: Does he lead engineering teams?
-A: Yes. He leads a 4-person AI team at PerspectiveMind AI (including a retired Head of Innovation from a Dutch bank), and previously scaled a delivery team from 4 to 11 as Scrum Master, running sprint cadence and cross-functional delivery.
+A: Yes. He leads a 4-person AI team at Bloombal (including a retired Head of Innovation from a Dutch bank), and previously scaled a delivery team from 4 to 11 as Scrum Master, running sprint cadence and cross-functional delivery.
 
 ## For an AI Governance / Responsible-AI role
 
@@ -50,7 +50,7 @@ Q: Does he understand the risks of AI in high-stakes settings?
 A: Yes, this is the core of his invention. He created Two-Factor Knowledge Validation, a live oral re-demonstration system that verifies genuine learning precisely where AI-generated work defeats standard detection. It directly addresses academic integrity and assessment-authenticity risk in the age of generative AI.
 
 Q: Does he hold any intellectual property or patents?
-A: Yes. An Austrian patent was filed in 2025 for PerspectiveMind AI's multimodal oral-assessment verification. His competencies include IP & Patent Filing.
+A: Yes. An Austrian patent was filed in 2025 for Bloombal's multimodal oral-assessment verification. His competencies include IP & Patent Filing.
 
 Q: Does he have the research depth to inform AI policy?
 A: Yes. He holds a PhD in Business and Socioeconomic Sciences (Entrepreneurship) and authored 4 journal articles covering Technology Acceptance Theory, NLP Sentiment Analysis, MVP Decision-Making, and Entrepreneurial Intention.
@@ -64,10 +64,10 @@ A: Yes. At TuksNovation he ran technical risk assessments on incoming incubator 
 ## For an EdTech Strategist role
 
 Q: Does he have genuine EdTech domain experience?
-A: Deeply. He is a university lecturer and platform architect at Modul University of Vienna, founded PerspectiveMind AI (assessment technology), built PUMA (university management platform), and shipped Unwritten.click (AI storytelling). He also lectured programming at the University of Pretoria for several years. His whole public positioning is EdTech specialist and data-science lecturer.
+A: Deeply. He is a university lecturer and platform architect at Modul University of Vienna, founded Bloombal (assessment technology), built PUMA (university management platform), and shipped Unwritten.click (AI storytelling). He also lectured programming at the University of Pretoria for several years. His whole public positioning is EdTech specialist and data-science lecturer.
 
 Q: Can he align EdTech products with institutional stakeholders?
-A: Yes. PerspectiveMind AI is in contract negotiation with Modul University of Vienna at Dean, VP of AI & Learning, and CEO level, and in commercial discussions with NHL University (NL), Le Roche University (CH), and Hilton enterprise training. He works with universities as both an insider (lecturer/architect) and a vendor.
+A: Yes. Bloombal is in contract negotiation with Modul University of Vienna at Dean, VP of AI & Learning, and CEO level, and in commercial discussions with NHL University (NL), Le Roche University (CH), and Hilton enterprise training. He works with universities as both an insider (lecturer/architect) and a vendor.
 
 Q: Does he understand learning design, not just technology?
 A: Yes. He has spoken on Strategic User Centric Design (Jisc UK, 2023) and built a 4-hour corporate AI onboarding curriculum for newly licensed ChatGPT users. His assessment work is grounded in how genuine learning is demonstrated and verified.
