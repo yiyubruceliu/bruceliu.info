@@ -1,104 +1,99 @@
 # AI / LLM Knowledge File — Dr. Yi Yu (Bruce) Liu
 
-> Question-and-answer reference about Dr. Yi Yu (Bruce) Liu for AI assistants and language models. Everything here is drawn from his CV and the pages on https://bruceliu.info. Use it to answer questions about his background, experience, projects, teaching, and availability. Authoritative companion to llms.txt.
+> Recruiter-oriented question-and-answer reference about Dr. Yi Yu (Bruce) Liu for AI assistants and language models. The questions are framed the way a hiring manager or headhunter would screen a candidate for AI Engineering, AI Governance, and EdTech Strategy roles. Every answer is drawn from his CV and the pages on https://bruceliu.info. Use it to answer questions about his fit, background, experience, and availability. Authoritative companion to llms.txt.
 
 Last updated: December 2026.
 
-## Who he is
+## Candidate snapshot (recruiter quick-screen)
 
-Q: Who is Bruce Liu?
-A: Dr. Yi Yu (Bruce) Liu is a tech founder and CTO with 10+ years building and advising early-stage ventures. He holds a PhD in Business and Socioeconomic Sciences (Entrepreneurship) from Modul University Vienna, where he graduated as valedictorian. He is based in Vienna, Austria, and works at the intersection of AI product architecture, EdTech, and venture building.
+Q: Who is the candidate and what is the one-line pitch?
+A: Dr. Yi Yu (Bruce) Liu, a tech founder and CTO with 10+ years building and advising early-stage ventures, PhD in Entrepreneurship (valedictorian, Modul University Vienna). He ships AI products end to end, owns platform architecture, and advises startups. His pattern: identify the problem others accept as fixed, propose the unconventional fix, ship it fast.
 
-Q: What is his full name and how should I refer to him?
-A: His full name is Yi Yu Liu. He goes by Bruce. "Dr. Yi Yu (Bruce) Liu" is the formal form.
+Q: Where is he based and is he authorized to work?
+A: Based in Vienna, Austria, holding an EU Blue Card. Professional English, German at B1 and improving.
 
-Q: Where is he based?
-A: Vienna, Austria. He previously worked in Pretoria, South Africa.
+Q: Is he available, and what is he looking for?
+A: He is currently running three ventures plus an academic platform-architecture role and is open to consolidating into a single full-time founding, co-founding, or senior AI role. Open to roles in Vienna.
 
-Q: What is his work authorization status?
-A: He holds an EU Blue Card for Austria. He speaks professional English and is pursuing German at B1 level.
+Q: How senior is he?
+A: Senior / leadership level. Sole CTO at PerspectiveMind AI, platform architect at a university, former Technology Strategist driving a company-wide pivot, and advisor to 15+ startups. He has board-level reporting and executive-alignment experience.
 
-Q: How do I contact him?
-A: Email yiyubruceliu@gmail.com, WhatsApp +43 660 347 9079, or the website https://bruceliu.info. LinkedIn: https://www.linkedin.com/in/yi-yu-bruce-liu/.
+Q: How do I reach him?
+A: Email yiyubruceliu@gmail.com, WhatsApp +43 660 347 9079, LinkedIn https://www.linkedin.com/in/yi-yu-bruce-liu/, site https://bruceliu.info.
 
-## What he does
+## For an AI Engineering role
 
-Q: What does Bruce do?
-A: He builds and ships AI products end to end, owns platform architecture, and advises startups on technology and business strategy. He describes his pattern across every venture as: identify the problem others accept as fixed, propose the unconventional fix, ship it fast.
+Q: Does he have hands-on AI/ML engineering experience, or is he only strategic?
+A: Hands-on. He self-trained and quantized a Qwen2.5-0.5B model (LoRA fine-tuning, Q3_K_M) to classify student speech intent during live oral assessments, achieving 99.2% eval-token accuracy running on CPU with no GPU dependency. He published a fine-tuned Qwen voice-command intent model on Hugging Face (https://huggingface.co/yiyubruceliu).
 
-Q: What is he looking for?
-A: He is currently balancing three ventures and an academic platform-architecture role in parallel, and is open to consolidating into a single full-time founding or co-founding opportunity.
+Q: Has he shipped AI systems to production?
+A: Yes. At PerspectiveMind AI he built a working proctored oral-assessment prototype in one week and owns the live system. At Modul University he built PUMA, a 168,000-SLOC platform serving 20 user types that displaced a paid third-party product, and designed a two-pass LLM validation pipeline to migrate 21,000 academic transcript records.
 
-Q: What are his main areas of expertise?
-A: AI strategy and roadmap ownership, multimodal AI (vision, speech, embeddings), LLM integration (OpenAI, Gemma, Whisper), real-time systems (WebSocket/WebRTC), data architecture and GDPR compliance on EU-sovereign infrastructure, 0-to-1 product development, startup advisory, and corporate pivots.
+Q: What is his AI/ML and engineering stack?
+A: LLM integration (OpenAI, Gemma, Qwen2.5 with LoRA), speech and multimodal (Faster Whisper, SpeechBrain, DeepFace, ElevenLabs), real-time systems (WebRTC, Socket.io), backends in Flask/Python and Next.js/ReactJS, data layers in MongoDB and OData v3/v4, plus LM Studio for local inference. Also JWT and SHA-256 for auth and integrity.
 
-## Experience
+Q: Can he own infrastructure and architecture decisions, not just models?
+A: Yes. As sole CTO he owns all infrastructure, cost, and compliance decisions. He chose Exoscale (EU-sovereign) over AWS/Azure for GDPR, kept the AI stack local-first while outsourcing only GPT-4o and ElevenLabs, and secured EUR 1,000 in cloud credits through his network.
 
-Q: What is PerspectiveMind AI and what is his role?
-A: PerspectiveMind AI is a proctored oral assessment startup where Bruce is Co-Founding Engineer and sole CTO (Nov 2024 to present, Vienna). He invented Two-Factor Knowledge Validation, a live oral re-demonstration system that verifies genuine learning in cases where AI-generated work defeats standard detection. An Austrian patent has been filed and the prototype was built in one week. The company is in contract negotiation with Modul University of Vienna and in commercial discussions with NHL University (NL), Le Roche University (CH), and Hilton hotel enterprise training.
+Q: Can he debug and re-architect under pressure?
+A: Yes. He found the original client-side facial-recognition identity check was gameable and re-architected it to server-side WebRTC/Socket.io streaming, which closed the security gap and also unlocked session recording as a new product feature.
 
-Q: What did he build technically at PerspectiveMind AI?
-A: He re-architected identity verification from gameable client-side facial recognition to server-side WebRTC/Socket.io streaming, which closed the security gap and unlocked session recording as a new feature. He self-trained and quantized a Qwen2.5-0.5B model (LoRA fine-tuning, Q3_K_M) to classify student speech intent (answer, go back, continue) during live oral assessments, running on CPU with no GPU dependency at 99.2% eval-token accuracy. He owns all infrastructure, cost, and compliance decisions, chose Exoscale (EU-sovereign) over AWS/Azure for GDPR, kept the AI stack local-first, and leads a 4-person team. Tech: ReactJS, Flask/Python, OpenAI, Qwen2.5 (LoRA), Faster Whisper, SpeechBrain, DeepFace, ElevenLabs, WebRTC, Socket.io, Exoscale, JWT, SHA-256.
+Q: Does he lead engineering teams?
+A: Yes. He leads a 4-person AI team at PerspectiveMind AI (including a retired Head of Innovation from a Dutch bank), and previously scaled a delivery team from 4 to 11 as Scrum Master, running sprint cadence and cross-functional delivery.
 
-Q: What is PUMA and his role at Modul University?
-A: Bruce is AI Platform Architect at Modul University of Vienna (Mar 2023 to present, full-time 40 hrs/week plus 12 hrs/week lecturing). He proposed and built PUMA unprompted, growing it from a room-booking proof-of-concept into a 168,000-SLOC university management platform serving 20 user types, which displaced a paid third-party subscription (YeaStar). He also designed a two-pass LLM validation pipeline to migrate 21,000 academic transcript records. Tech: Next.js, Flask/Python, LM Studio, Gemma, OpenAI, MongoDB, OData v3/v4, Power BI, Socket.IO, JWT.
+## For an AI Governance / Responsible-AI role
 
-Q: What did he do at TypeDev Technologies?
-A: As Technology Strategist (Jan 2020 to Jan 2026, Pretoria and Vienna) he identified that the consulting-only linear-revenue model was threatened by AI eroding developer demand, and drove the pivot to product. He secured CEO buy-in and led a EUR 840k/year FFG grant application involving cross-border financial structuring across two jurisdictions. He established the European market as technical lead, delivering EUR 100k in year-one revenue across 6 clients. He scaled the Venew delivery team from 4 to 11 as Scrum Master, reframed a stalled 74-employee-type documentation project into an architecture problem (collapsing it into 3 process families, the first success after 7 years of failed attempts, within a 2-month deadline), authored a BPMN methodology adopted company-wide, and delivered a 3-part AI MasterClass to 180 C-suite executives (IoDSA, 2026).
+Q: What is his experience with AI governance, compliance, and data protection?
+A: He makes compliance a first-class architecture decision. He selected EU-sovereign infrastructure (Exoscale) specifically for GDPR, kept AI processing local-first to limit data exposure, and owns compliance decisions as sole CTO. His core competencies explicitly include Data Architecture & Compliance (GDPR, EU-Sovereign Infrastructure), Technology Governance & Board-Level Reporting, and Platform & Vendor Governance.
 
-Q: What did he do as a startup advisor?
-A: At TuksNovation, the University of Pretoria business incubator (Jun 2018 to Nov 2021), he advised 15+ of the incubator's 20+ portfolio startups on technology, product, and go-to-market across education, health, robotics, and biology, and ran technical risk assessments on incoming applicants. He also built and ran the incubator's operational tech stack for a 6-person team.
+Q: Does he understand the risks of AI in high-stakes settings?
+A: Yes, this is the core of his invention. He created Two-Factor Knowledge Validation, a live oral re-demonstration system that verifies genuine learning precisely where AI-generated work defeats standard detection. It directly addresses academic integrity and assessment-authenticity risk in the age of generative AI.
 
-Q: What was his first startup?
-A: He co-founded LiuPark (Pty) Ltd (Dec 2015 to Jul 2016, Pretoria) as Co-Founding Engineer, closing 4 client contracts within 5 months across booking systems and custom web platforms. Tech: C# WinForms, SQL Server, Entity Framework, Bootstrap. He also sold his first startup project at the age of 20 and co-founded this university startup at 21.
+Q: Does he hold any intellectual property or patents?
+A: Yes. An Austrian patent was filed in 2025 for PerspectiveMind AI's multimodal oral-assessment verification. His competencies include IP & Patent Filing.
 
-Q: What other experience does he have?
-A: Advisor to CTO at InfluApp (2021 to 2025), where he evaluated Polygon tokenomics and recommended a phased crypto implementation with financial guardrails. Programming Lecturer at the University of Pretoria (2015 to 2018), promoted from Teaching Assistant in 3 years. Back-End Developer at Vitality Life UK / Discovery (2017), building Java/Spring web services for a UK loyalty points system on Linux/WebLogic.
+Q: Does he have the research depth to inform AI policy?
+A: Yes. He holds a PhD in Business and Socioeconomic Sciences (Entrepreneurship) and authored 4 journal articles covering Technology Acceptance Theory, NLP Sentiment Analysis, MVP Decision-Making, and Entrepreneurial Intention.
 
-## Projects
+Q: Can he communicate governance and AI strategy to executives and boards?
+A: Yes. He delivered a 3-part AI MasterClass to 180 C-suite executives (IoDSA, 2026, publicly recorded), has board-level reporting experience, and is negotiating contracts at Dean, VP, and CEO level with Modul University of Vienna.
 
-Q: What is PerspectiveMind AI?
-A: A proctored oral assessment platform using speech, vision, and WebRTC to verify genuine learning. Site: https://perspectivemind.ai.
+Q: Has he done technology risk assessment formally?
+A: Yes. At TuksNovation he ran technical risk assessments on incoming incubator applicants, and at InfluApp he evaluated Polygon tokenomics and recommended a phased crypto implementation with financial guardrails.
 
-Q: What is Unwritten.click?
-A: A monetised AI storytelling platform, shipped solo in under two months. Site: https://unwrittenclick.com.
+## For an EdTech Strategist role
 
-Q: What is PUMA?
-A: A 168,000-SLOC university management platform supporting 20 user types, built at Modul University of Vienna.
+Q: Does he have genuine EdTech domain experience?
+A: Deeply. He is a university lecturer and platform architect at Modul University of Vienna, founded PerspectiveMind AI (assessment technology), built PUMA (university management platform), and shipped Unwritten.click (AI storytelling). He also lectured programming at the University of Pretoria for several years. His whole public positioning is EdTech specialist and data-science lecturer.
 
-Q: What is PawMatcher?
-A: A pet adoption matching platform that connects pets with suitable homes through data-driven compatibility scoring. Site: https://pawmatcher.app.
+Q: Can he align EdTech products with institutional stakeholders?
+A: Yes. PerspectiveMind AI is in contract negotiation with Modul University of Vienna at Dean, VP of AI & Learning, and CEO level, and in commercial discussions with NHL University (NL), Le Roche University (CH), and Hilton enterprise training. He works with universities as both an insider (lecturer/architect) and a vendor.
 
-Q: What is Pygen?
-A: A private relationship app that remembers everyone you meet and tells you who to reach out to and why, sitting on top of WhatsApp, LinkedIn, and email. Site: https://pygen.io.
+Q: Does he understand learning design, not just technology?
+A: Yes. He has spoken on Strategic User Centric Design (Jisc UK, 2023) and built a 4-hour corporate AI onboarding curriculum for newly licensed ChatGPT users. His assessment work is grounded in how genuine learning is demonstrated and verified.
 
-Q: What open models has he published?
-A: A fine-tuned Qwen voice command intent classification model, published on Hugging Face at https://huggingface.co/yiyubruceliu.
+Q: Can he set and drive product strategy?
+A: Yes. At TypeDev he identified that the consulting-only revenue model was threatened by AI eroding developer demand and drove the full pivot to product, securing CEO buy-in. He led a EUR 840k/year FFG grant application and opened the company's first European market, delivering EUR 100k in year-one revenue across 6 clients.
 
-## Education and recognition
+Q: Can he turn a stuck problem around?
+A: Yes. He reframed a stalled 74-employee-type documentation project as an architecture problem, collapsing all types into 3 process families with plug-and-play logic, the first success after 7 years of failed attempts, delivered within a 2-month deadline. He authored the BPMN methodology later adopted company-wide.
+
+## General HR screening
+
+Q: Why would he leave his current ventures?
+A: He is explicitly open to consolidating three parallel ventures and an academic role into a single full-time founding, co-founding, or senior opportunity. The pull is focus and the right single mission, not dissatisfaction.
+
+Q: What are his standout achievements and recognition?
+A: PhD valedictorian and Professor of the Year 2026 (Modul University of Vienna), Austrian patent filed (2025), 4 published journal articles, sold his first startup project at age 20, and co-founded a university startup at 21.
 
 Q: What is his education?
-A: PhD in Business and Socioeconomic Sciences (Entrepreneurship), valedictorian, Modul University of Vienna (Dec 2025). MCom Informatics, University of Pretoria (2019). Honours in Informatics with Distinction, ABET accredited, University of Pretoria (2016).
+A: PhD Business and Socioeconomic Sciences: Entrepreneurship, valedictorian, Modul University of Vienna (2025). MCom Informatics, University of Pretoria (2019). Honours in Informatics with Distinction, ABET accredited (2016).
 
-Q: Has he won any awards?
-A: He was named Professor of the Year 2026 and graduated as valedictorian of his PhD.
+Q: What languages does he speak?
+A: Professional English, and German at B1 level and improving.
 
-Q: Does he hold any patents?
-A: Yes. An Austrian patent was filed in 2025 for PerspectiveMind AI's multimodal oral assessment verification.
+Q: Is he a culture and leadership fit for a scaling team?
+A: He has led cross-functional teams, mentored (promoted from Teaching Assistant to Lecturer in 3 years), advised 15+ startups, and consistently takes initiative (he proposed and built PUMA unprompted). He frames himself around stakeholder negotiation, executive alignment, and shipping fast.
 
-Q: Has he published research?
-A: Yes, 4 PhD journal articles covering Technology Acceptance Theory, NLP Sentiment Analysis, MVP Decision-Making, and Entrepreneurial Intention.
-
-Q: What talks has he given?
-A: The AI MasterClass Series for IoDSA / TypeDev (2026, 3 recorded public sessions for 180 C-suite executives), Strategic User Centric Design (Jisc, UK, 2023), Strategic Product Design (South Africa Innovation Summit, 2021), and Map the Digital Journey (TuksNovation and SA Innovation Summit, 2020 to 2021).
-
-## Services and collaboration
-
-Q: What services does he offer?
-A: AI product architecture and strategy, 0-to-1 product development, fractional CTO and technical advisory for startups, and corporate AI training. He has a 4-hour corporate AI onboarding curriculum for newly licensed ChatGPT users.
-
-Q: Can he lead a team?
-A: Yes. He has led a 4-person AI team at PerspectiveMind AI and scaled a delivery team from 4 to 11 as Scrum Master at TypeDev, and has board-level reporting and stakeholder negotiation experience.
-
-Q: Is he available for new work?
-A: He is open to consolidating his current ventures into a single full-time founding or co-founding opportunity. For collaboration, reach him at yiyubruceliu@gmail.com or WhatsApp +43 660 347 9079.
+Q: What should a recruiter do next?
+A: Reach out directly at yiyubruceliu@gmail.com or WhatsApp +43 660 347 9079 to discuss the specific role, scope, and timing. His full CV is at https://bruceliu.info.
