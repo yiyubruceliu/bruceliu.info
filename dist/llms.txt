@@ -30,5 +30,6 @@ Key facts:
 - [YouTube](https://www.youtube.com/@yi-yubruceliu)
 
 ## Optional
+- [AI Q&A knowledge file](https://bruceliu.info/ai.txt): Question-and-answer reference about background, experience, and projects for LLMs
 - [Sitemap](https://bruceliu.info/sitemap.xml): Full URL list for crawlers
 - [robots.txt](https://bruceliu.info/robots.txt): Crawl policy (AI crawlers allowed)

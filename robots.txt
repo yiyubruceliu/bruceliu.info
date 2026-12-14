@@ -31,3 +31,5 @@ Sitemap: https://bruceliu.info/sitemap.xml
 
 # LLM-oriented site summary (https://llmstxt.org/)
 # https://bruceliu.info/llms.txt
+# AI Q&A knowledge file
+# https://bruceliu.info/ai.txt
