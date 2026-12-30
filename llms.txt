@@ -28,6 +28,7 @@ Key facts:
 - [GitHub](https://github.com/yiyubruceliu/)
 - [Hugging Face](https://huggingface.co/yiyubruceliu)
 - [YouTube](https://www.youtube.com/@yi-yubruceliu)
+- [ORCID](https://orcid.org/0009-0005-1099-8390)
 
 ## Optional
 - [AI Q&A knowledge file](https://bruceliu.info/ai.txt): Question-and-answer reference about background, experience, and projects for LLMs
