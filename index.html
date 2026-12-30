@@ -27,6 +27,7 @@
 	<link rel="preconnect" href="https://www.googletagmanager.com">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link rel="preload" as="image" href="img/profile.webp" type="image/webp" fetchpriority="high">
 
 	<!-- Open Graph -->
 	<meta property="og:type" content="profile">
@@ -146,16 +147,16 @@
 
 	<div class="icon-bar">
 		<a href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fbruceliu.info%2F"
-			class="facebook"><i class="fab fa-facebook-f"></i></a>
+			class="facebook" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
 		<a href="https://x.com/intent/tweet?url=https%3A%2F%2Fbruceliu.info%2F&text=Dr.%20Yi%20Yu%20(Bruce)%20Liu%20%E2%80%94%20EdTech%20Specialist" class="twitter" aria-label="Share on X">
 			<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true">
 				<path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
 			</svg>
 		</a>
 		<!-- <a href="https://plus.google.com/share?url=bruceliu.info" class="google"><i class="fab fa-google"></i></a> -->
-		<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbruceliu.info%2F" class="linkedin"><i
+		<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fbruceliu.info%2F" class="linkedin" aria-label="Share on LinkedIn"><i
 				class="fab fa-linkedin"></i></a>
-		<a href="https://wa.me/436603479079?text=Check%20out%20Bruce%27s%20profile%20at%20https%3A%2F%2Fbruceliu.info%2F" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+		<a href="https://wa.me/436603479079?text=Check%20out%20Bruce%27s%20profile%20at%20https%3A%2F%2Fbruceliu.info%2F" class="whatsapp" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
 	</div>
 	<!-- End Header Area -->
 	<!-- Start Banner Area -->
@@ -172,28 +173,28 @@
 							<p>Patent Holder, AI-Resistant Assessment</p>
 						</div>
 						<div class="header-social">
-							<a href="https://www.linkedin.com/in/yi-yu-bruce-liu/"> <i class="fab fa-linkedin"></i>
+							<a href="https://www.linkedin.com/in/yi-yu-bruce-liu/" aria-label="LinkedIn"> <i class="fab fa-linkedin"></i>
 								<div class="d-xs">Linked In</div>
 							</a>
-							<a href="https://www.facebook.com/brucey.me"> <i class="fab fa-facebook"></i>
+							<a href="https://www.facebook.com/brucey.me" aria-label="Facebook"> <i class="fab fa-facebook"></i>
 								<div class="d-xs">Facebook</div>
 							</a>
-							<a href="https://www.instagram.com/brucey.who_am_i_even/"> <i class="fab fa-instagram"></i>
+							<a href="https://www.instagram.com/brucey.who_am_i_even/" aria-label="Instagram"> <i class="fab fa-instagram"></i>
 								<div class="d-xs">Instagram</div>
 							</a>
-							<a href="https://github.com/yiyubruceliu/"> <i class="fab fa-github"></i>
+							<a href="https://github.com/yiyubruceliu/" aria-label="GitHub"> <i class="fab fa-github"></i>
 								<div class="d-xs">GitHub</div>
 							</a>
-							<a href="https://www.youtube.com/@yi-yubruceliu"> <i class="fab fa-youtube"></i>
+							<a href="https://www.youtube.com/@yi-yubruceliu" aria-label="YouTube"> <i class="fab fa-youtube"></i>
 								<div class="d-xs">YouTube</div>
 							</a>
-							<a href="https://www.researchgate.net/profile/Yi-Yu-Liu-4" target="_blank" rel="noopener"> <i class="fab fa-researchgate"></i>
+							<a href="https://www.researchgate.net/profile/Yi-Yu-Liu-4" target="_blank" rel="noopener" aria-label="ResearchGate"> <i class="fab fa-researchgate"></i>
 								<div class="d-xs">ResearchGate</div>
 							</a>
-							<a href="https://scholar.google.com/citations?user=0Xly6oUAAAAJ&hl=en" target="_blank" rel="noopener"> <i class="fas fa-graduation-cap"></i>
+							<a href="https://scholar.google.com/citations?user=0Xly6oUAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"> <i class="fas fa-graduation-cap"></i>
 								<div class="d-xs">Scholar</div>
 							</a>
-							<a href="https://orcid.org/0009-0005-1099-8390" target="_blank" rel="noopener"> <i class="fab fa-orcid"></i>
+							<a href="https://orcid.org/0009-0005-1099-8390" target="_blank" rel="noopener" aria-label="ORCID"> <i class="fab fa-orcid"></i>
 								<div class="d-xs">ORCID</div>
 							</a>
 							</div>
@@ -214,8 +215,12 @@
 					<!-- / Circles and etc -->
 					<!-- Banner right photo -->
 					<div class="banner-portrait-wrap" data-aos="fade-left">
-						<img class="img-fluid banner-portrait" src="img/profile.png"
-							alt="Professional headshot of Dr. Yi Yu (Bruce) Liu in a charcoal suit and glasses.">
+						<picture>
+							<source type="image/webp" srcset="img/profile.webp">
+							<img class="img-fluid banner-portrait" src="img/profile.png"
+								alt="Professional headshot of Dr. Yi Yu (Bruce) Liu in a charcoal suit and glasses."
+								width="1000" height="1250" fetchpriority="high">
+						</picture>
 					</div>
 					<!-- / Banner photo -->
 				</div>
@@ -237,9 +242,12 @@
 					<div class="triangle triangle-4"> <img src="img/obj_triangle.png" alt="" class="img-fluid"> </div>
 					<!-- / Circles and etc -->
 					<!-- About photo -->
-					<div class="box-img"> <img class="img-fluid" src="img/profile.png"
+					<div class="box-img"> <picture>
+							<source type="image/webp" srcset="img/profile.webp">
+							<img class="img-fluid" src="img/profile.png"
 							alt="Professional headshot of Dr. Yi Yu (Bruce) Liu in a charcoal suit and glasses."
-							data-aos="fade-up"> </div>
+							data-aos="fade-up" width="1000" height="1250" loading="lazy">
+						</picture> </div>
 					<!-- / About photo -->
 				</div>
 				<div class="col-lg-5 col-md-12 about-right" data-aos="fade-left">
@@ -726,16 +734,16 @@
 							<h4>Follow Me</h4>
 						</div>
 						<div class="footer-social">
-							<a href="https://www.linkedin.com/in/yi-yu-bruce-liu/"> <i class="fab fa-linkedin"></i> </a>
-							<a href="https://www.facebook.com/brucey.me"> <i class="fab fa-facebook"></i> </a>
-							<a href="https://www.instagram.com/brucey.who_am_i_even/"> <i class="fab fa-instagram"></i>
+							<a href="https://www.linkedin.com/in/yi-yu-bruce-liu/" aria-label="LinkedIn"> <i class="fab fa-linkedin"></i> </a>
+							<a href="https://www.facebook.com/brucey.me" aria-label="Facebook"> <i class="fab fa-facebook"></i> </a>
+							<a href="https://www.instagram.com/brucey.who_am_i_even/" aria-label="Instagram"> <i class="fab fa-instagram"></i>
 							</a>
-							<a href="https://github.com/yiyubruceliu/"> <i class="fab fa-github"></i> </a>
-							<a href="https://www.youtube.com/@yi-yubruceliu"> <i class="fab fa-youtube"></i> </a>
-							<a href="https://www.researchgate.net/profile/Yi-Yu-Liu-4" target="_blank" rel="noopener"> <i class="fab fa-researchgate"></i> </a>
-							<a href="https://scholar.google.com/citations?user=0Xly6oUAAAAJ&hl=en" target="_blank" rel="noopener"> <i class="fas fa-graduation-cap"></i> </a>
-							<a href="https://orcid.org/0009-0005-1099-8390" target="_blank" rel="noopener"> <i class="fab fa-orcid"></i> </a>
-							<a href="https://research.modul.ac.at/en/persons/bruce-liu/" target="_blank" rel="noopener"> <i class="fas fa-university"></i> </a>
+							<a href="https://github.com/yiyubruceliu/" aria-label="GitHub"> <i class="fab fa-github"></i> </a>
+							<a href="https://www.youtube.com/@yi-yubruceliu" aria-label="YouTube"> <i class="fab fa-youtube"></i> </a>
+							<a href="https://www.researchgate.net/profile/Yi-Yu-Liu-4" target="_blank" rel="noopener" aria-label="ResearchGate"> <i class="fab fa-researchgate"></i> </a>
+							<a href="https://scholar.google.com/citations?user=0Xly6oUAAAAJ&hl=en" target="_blank" rel="noopener" aria-label="Google Scholar"> <i class="fas fa-graduation-cap"></i> </a>
+							<a href="https://orcid.org/0009-0005-1099-8390" target="_blank" rel="noopener" aria-label="ORCID"> <i class="fab fa-orcid"></i> </a>
+							<a href="https://research.modul.ac.at/en/persons/bruce-liu/" target="_blank" rel="noopener" aria-label="MODUL Research profile"> <i class="fas fa-university"></i> </a>
 						</div>
 					</div>
 				</div>
@@ -772,7 +780,7 @@
 	<!-- end Modal-->
 	<!-- Back to Top -->
 	<div id="back-top" style="font-size: x-small; color:black">
-		<a title="Go to Top" href="#"> <i class="fa fa-sort-up"></i> </a>
+		<a title="Go to Top" href="#" aria-label="Go to top"> <i class="fa fa-sort-up"></i> </a>
 		back up
 	</div>
 	<!-- End Back to Top -->
